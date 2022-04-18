@@ -1,10 +1,10 @@
 To add a gradient simply use:
-[QUOTE]<GRADIENT:hexcode>Your text here</GRADIENT:hexcode>[/QUOTE]
+`<GRADIENT:hexcode>Your text here</GRADIENT:hexcode>`
 ![image](https://user-images.githubusercontent.com/89465588/163754719-c45cab1e-3336-4d6f-8aee-bc9594a9b8e5.png)
 
 
 To use the rainbow simply use:
-[QUOTE]<RAINBOW1>Your text here</RAINBOW>[/QUOTE]
+`<RAINBOW1>Your text here</RAINBOW>`
 The number in <RAINBOW1> refers to the saturation. The higher the number the more saturated it will be (lighter the colors). 100 Is the highest saturation.
 Here is a rainbow with low saturation (number 1):
 
@@ -16,7 +16,7 @@ Here is a rainbow with high saturation (number 100):
 
 
 Here is how you can add a single Hex gradient:
-[QUOTE]<SOLID:hexcode>Your text here[/QUOTE] or [QUOTE]<#hexcode>Your text here[/QUOTE]
+`<SOLID:hexcode>Your text here` or `<#hexcode>Your text here`
 You do not need to close off a solid color with </SOLID>
 
 ![image](https://user-images.githubusercontent.com/89465588/163754797-5d3343cf-7820-4dca-bf8b-2472af8075f4.png)
