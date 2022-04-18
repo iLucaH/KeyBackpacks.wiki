@@ -1,3 +1,5 @@
+Here is a list of all the material names you can use. Please understand that not all material textures will work depending on your server version. Stained glass may not colorize depending on your server version. This was designed for 1.13+ servers, so backwards compatibility is not perfect. 
+
 * ACACIA_BOAT 
 * ACACIA_BUTTON 
 * ACACIA_DOOR 
