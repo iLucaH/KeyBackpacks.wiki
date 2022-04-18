@@ -13,3 +13,5 @@ Pages:
 > [List of material types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-material-types.)
 
 > [Commands and permissions](https://github.com/iLucaH/KeyBackpacks/wiki/Commands)
+
+> [API](https://github.com/iLucaH/KeyBackpacks)
