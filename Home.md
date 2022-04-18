@@ -10,6 +10,6 @@ Pages:
 
 > List of sound effect types.
 
-> List of material types.
+> [List of material types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-material-types.)
 
 
