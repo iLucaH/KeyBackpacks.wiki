@@ -6,7 +6,7 @@ Pages:
 
 > [How to use HEX/RGB Colors.](https://github.com/iLucaH/KeyBackpacks/wiki/How-to-use-HEX-RGB-Colors)
 
-> List of particle types.
+> [List of particle types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-particle-types)
 
 > List of sound effect types.
 
