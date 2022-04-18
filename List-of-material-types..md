@@ -15,8 +15,6 @@
 * ACACIA_WALL_SIGN 
 * ACACIA_WOOD 
 * ACTIVATOR_RAIL 
-* AIR
-* https://minecraft.gamepedia.com/Air
 * ALLIUM 
 * ANDESITE 
 * ANDESITE_SLAB 
