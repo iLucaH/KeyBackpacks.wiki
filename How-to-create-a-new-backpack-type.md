@@ -1,9 +1,10 @@
 Backpacks are created in the backpacks.yml file. There is no limit to how many you can create.
 
 You simply just have to copy and paste the format. The only thing that has to change is the backpack id. For example, 'default'.
+
 ![image](https://user-images.githubusercontent.com/89465588/163754153-0b9dd89b-051a-483e-92e5-8a32df21006b.png)
 
-`backpacks:
+```backpacks:
   default: # This is the only thing that has to change. This is the name of the backpack.
     item-material: 'CHEST'
     display-name: '&a&lDefault Backpack'
@@ -101,7 +102,8 @@ You simply just have to copy and paste the format. The only thing that has to ch
         9:
           enabled: true
           capacity-amount: 1000
-          price: 9000`
+          price: 9000
+```
 
 To use a custom texture player head as the backpack item, you have to add in the texture by adding in 'head-texture' underneath 'item-material'.
 For example:
