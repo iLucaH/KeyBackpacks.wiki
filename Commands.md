@@ -12,8 +12,21 @@ Permission for all the commands: `keybackpacks.admin`
 
 **/keybackpack give <name> <key> <amount> <true:false>**
 > This command gives someone crate keys. 
+
 > Name = name of player.
+
 > Key = name of key.
+
 > Amount = amount of keys to give.
+
 > True:False = Whether or not to give them a physical key if a backpack cannot be found in their inventory.
 
+
+**/keybackpack keyall <key> <amount> <true:false>**
+> Handles giving keys to everyone instead of one player.
+
+> Key = name of key.
+
+> Amount = amount of keys to give.
+
+> True:False = Whether or not to give them a physical key if a backpack cannot be found in their inventory.
