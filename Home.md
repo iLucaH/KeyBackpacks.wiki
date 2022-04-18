@@ -8,7 +8,7 @@ Pages:
 
 > [List of particle types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-particle-types)
 
-> List of sound effect types.
+> [List of sound effect types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-sound-effect-types.).
 
 > [List of material types.](https://github.com/iLucaH/KeyBackpacks/wiki/List-of-material-types.)
 
