@@ -1,5 +1,7 @@
 Here is a list of all the particle names you can use. Please understand that not all particles will work depending on your server version.
 
+WARN - Do not include the number (obviously).
+
 1. ASH
 1. BARRIER
 1. BLOCK_CRACK
